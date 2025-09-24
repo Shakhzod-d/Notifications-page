@@ -16,3 +16,4 @@ markAll.addEventListener("click", () => {
     unread.innerText = newUnreadMessages.length;
 })
 
+// this is testing comment
